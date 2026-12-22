@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>発音が気になるときのガイド | 側音化構音</title>
+<meta name="description" content="「滑舌が悪い」で終わらせなくていいかもしれない。側音化構音の仕組み、校内アンケート、相談先の探し方をまとめたガイドです。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="blob blob-yellow" aria-hidden="true"></div>
+  <div class="blob blob-mint" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="kicker">発音のことで、少しだけ。</p>
+    <h1>「滑舌が悪い」で<br>終わらせなくて<br>いいかもしれない。</h1>
+    <div class="chips" role="group" aria-label="言いにくい音の例">
+      <button class="chip chip-pink" data-sound="き">キ</button>
+      <button class="chip chip-mint" data-sound="し">シ</button>
+      <button class="chip chip-yellow" data-sound="ち">チ</button>
+      <button class="chip chip-blue" data-sound="り">リ</button>
+      <span class="chips-note">だけ言いにくい、とか。</span>
+    </div>
+    <p class="lead">録音した自分の声が、思っていた音と違った。そういう発音には、名前があることがあります。</p>
+    <nav class="toc" aria-label="目次">
+      <a href="#what">側音化構音って何？</a>
+      <a href="#survey">校内アンケート</a>
+      <a href="#check">セルフチェック</a>
+      <a href="#consult">相談先</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="what" class="reveal">
+    <h2><span class="num num-coral">1</span>側音化構音って何？</h2>
+    <div class="card term-card">
+      <p class="term">側音化構音 <span class="reading">そくおんかこうおん</span></p>
+      <p>息が舌の中央ではなく、横から漏れてしまう発音のしかた。努力不足でも、性格でもありません。</p>
+    </div>
+    <figure class="diagram card">
+      <svg viewBox="0 0 640 300" role="img" aria-label="舌の横から息が漏れる図">
+        <ellipse cx="320" cy="140" rx="170" ry="85" class="tongue"/>
+        <text x="320" y="158" class="tongue-label">舌</text>
+        <g class="air air-left">
+          <path d="M150 80 H60"/><path d="M60 80 l22 -12 v24 z"/>
+          <path d="M140 140 H40"/><path d="M40 140 l22 -12 v24 z"/>
+          <path d="M150 200 H60"/><path d="M60 200 l22 -12 v24 z"/>
+        </g>
+        <g class="air air-right">
+          <path d="M490 80 H580"/><path d="M580 80 l-22 -12 v24 z"/>
+          <path d="M500 140 H600"/><path d="M600 140 l-22 -12 v24 z"/>
+          <path d="M490 200 H580"/><path d="M580 200 l-22 -12 v24 z"/>
+        </g>
+      </svg>
+      <figcaption>息が舌の横から漏れる</figcaption>
+    </figure>
+    <p>ふつう、息は舌の中央を通ります。側音化構音では息が舌の横から漏れて、音がゆがんで聞こえます。ゆがみやすいのはイ段の音（キ・シ・チ・リなど）です。通じはするので、周りも本人も気づかないまま過ごすことがあります。</p>
+  </section>
+
+  <section id="survey" class="reveal">
+    <h2><span class="num num-teal">2</span>校内アンケートでは（65人）</h2>
+    <div class="bars">
+      <div class="bar-row">
+        <div class="bar-head"><span>この言葉を初めて聞いた</span><strong class="c-coral"><span class="count" data-count="78">0</span>%</strong></div>
+        <div class="bar-track"><div class="bar-fill bg-coral" data-width="78"></div></div>
+        <p class="bar-note">51 / 65人</p>
+      </div>
+      <div class="bar-row">
+        <div class="bar-head"><span>相談できる場所を知らない</span><strong class="c-teal"><span class="count" data-count="69">0</span>%</strong></div>
+        <div class="bar-track"><div class="bar-fill bg-teal" data-width="69"></div></div>
+        <p class="bar-note">45 / 65人</p>
+      </div>
+      <div class="bar-row">
+        <div class="bar-head"><span>「滑舌が悪いだけ」と思う</span><strong class="c-blue"><span class="count" data-count="52">0</span>%</strong></div>
+        <div class="bar-track"><div class="bar-fill bg-blue" data-width="52"></div></div>
+        <p class="bar-note">34 / 65人</p>
+      </div>
+    </div>
+    <p>名前も相談先も、知られていないのが現状でした。</p>
+  </section>
+
+  <section id="check" class="reveal">
+    <h2><span class="num num-blue">3</span>自分で確かめるなら</h2>
+    <p>スマホで自分の声を録音して聞き直すのが一番早いです。下の音を選んで、その音を含む言葉をゆっくり言ってみてください。</p>
+    <div class="sound-picker" role="group" aria-label="確かめる音">
+      <button class="sound-btn is-active" data-sound="き" data-example="きのう、きれい、きく">き</button>
+      <button class="sound-btn" data-sound="し" data-example="しろい、しごと、しる">し</button>
+      <button class="sound-btn" data-sound="ち" data-example="ちかい、ちから、ちず">ち</button>
+      <button class="sound-btn" data-sound="り" data-example="りんご、りゆう、りす">り</button>
+    </div>
+    <div class="card check-card">
+      <p class="check-example" id="check-example">きのう、きれい、きく</p>
+      <p id="check-guide">「き」の音で、息が横から漏れるような、湿った感じの音になっていないか聞いてみてください。</p>
+    </div>
+  </section>
+
+  <section id="consult" class="reveal">
+    <h2><span class="num num-coral">4</span>どこへ相談すればいい？</h2>
+    <ol class="flow">
+      <li class="flow-step step-pink">
+        <h3>保健室</h3>
+        <p>学校で一番近い窓口。地域の相談先や、ことばの教室について聞けることもあります。</p>
+      </li>
+      <li class="flow-step step-mint">
+        <h3>耳鼻咽喉科</h3>
+        <p>聴力や、発音に関わる器官に問題がないか診てもらえます。必要なら専門の施設を紹介してもらえます。</p>
+      </li>
+      <li class="flow-step step-blue">
+        <h3>言語聴覚士のいる病院・施設</h3>
+        <p>発音の評価と練習の指導の専門です。日本言語聴覚士協会のサイトで、いる施設を検索できます。</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="reveal">
+    <h2><span class="num num-teal">5</span>費用や回数は？</h2>
+    <p>施設によってかなり違います。病院で保険がきく場合もあれば、民間の相談室のように全額自己負担の場合もあります。通う回数も発音の状態によります。予約のときに「費用と、だいたいの回数」を先に聞いてしまうのが確実です。</p>
+    <p>通じているなら、無理に直す必要はありません。ただ、「名前がある」「相談先がある」と知っているだけで、自分の声への見方は少し変わります。私がそうでした。</p>
+    <p class="closing">誰かを指摘するためではなく、選択肢を知るために。</p>
+  </section>
+
+  <footer class="site-footer">
+    <p><strong>参考</strong>　ことばサポートネット『5歳児の発音評価ガイドブック』／日本言語聴覚士協会（施設検索）／関西医科大学附属病院「構音障害について」</p>
+    <p><strong>注意</strong>　このサイトは探究活動の一環で作ったもので、医療的な判断をするものではありません。発音の評価や練習は、言語聴覚士などの専門家に相談してください。</p>
+  </footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
